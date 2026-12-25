@@ -11,9 +11,9 @@ Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab
 | 01 | Thế nào là một kiến trúc tốt | [01-architecture-principles.md](01-architecture-principles.md) | [01-architecture-principles.pdf](01-architecture-principles.pdf) | Hoàn thành |
 | 02 | Các mẫu kiến trúc để mở rộng hệ thống | [02-scalability-patterns.md](02-scalability-patterns.md) | [02-scalability-patterns.pdf](02-scalability-patterns.pdf) | Hoàn thành |
 |  | **Lab & Quiz Bài 01-02** | [01-02-architecture-patterns-lab-quiz.md](01-02-architecture-patterns-lab-quiz.md) | [01-02-architecture-patterns-lab-quiz.pdf](01-02-architecture-patterns-lab-quiz.pdf) | Hoàn thành |
-| 03 | Backup và Disaster Recovery | | | Đang cập nhật |
-| 04 | Thực hành thiết kế kiến trúc | | | Đang cập nhật |
-|  | **Lab & Quiz Bài 03-04** | | | Đang cập nhật |
+| 03 | Backup và Disaster Recovery | [03-backup-and-disaster-recovery.md](03-backup-and-disaster-recovery.md) | [03-backup-and-disaster-recovery.pdf](03-backup-and-disaster-recovery.pdf) | Hoàn thành |
+| 04 | Thực hành thiết kế kiến trúc | [04-architecture-design-practice.md](04-architecture-design-practice.md) | [04-architecture-design-practice.pdf](04-architecture-design-practice.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 03-04** | [03-04-dr-design-lab-quiz.md](03-04-dr-design-lab-quiz.md) | [03-04-dr-design-lab-quiz.pdf](03-04-dr-design-lab-quiz.pdf) | Hoàn thành |
 
 ## Cần chuẩn bị gì
 
