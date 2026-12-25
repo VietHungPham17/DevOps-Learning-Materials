@@ -15,10 +15,10 @@ Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab
 | 04 | Quản lý gói phần mềm | | | Đang cập nhật |
 | 05 | Trình soạn thảo văn bản và Bash Scripting | | | Đang cập nhật |
 |  | **Lab & Quiz Bài 03-05** | | | Đang cập nhật |
-| 06 | Dịch vụ hệ thống và dịch vụ mạng | | | Đang cập nhật |
-| 07 | Database, Web Server và Disaster Recovery | | | Đang cập nhật |
-| 08 | Lưu trữ trên Linux | | | Đang cập nhật |
-|  | **Lab & Quiz Bài 06-08** | | | Đang cập nhật |
+| 06 | Dịch vụ hệ thống và dịch vụ mạng | [06-system-services-network.md](06-system-services-network.md) | [06-system-services-network.pdf](06-system-services-network.pdf) | Hoàn thành |
+| 07 | Database, Web Server và Disaster Recovery | [07-databases-webservers-dr.md](07-databases-webservers-dr.md) | [07-databases-webservers-dr.pdf](07-databases-webservers-dr.pdf) | Hoàn thành |
+| 08 | Lưu trữ trên Linux | [08-linux-storage.md](08-linux-storage.md) | [08-linux-storage.pdf](08-linux-storage.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 06-08** | [06-08-services-storage-lab-quiz.md](06-08-services-storage-lab-quiz.md) | [06-08-services-storage-lab-quiz.pdf](06-08-services-storage-lab-quiz.pdf) | Hoàn thành |
 | 09 | Nền tảng về mạng | | | Đang cập nhật |
 | 10 | Mạng trên Linux và cách tìm lỗi | | | Đang cập nhật |
 | 11 | Bảo mật Linux và bảo mật mạng | | | Đang cập nhật |
