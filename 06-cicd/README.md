@@ -14,9 +14,9 @@ Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab
 | 03 | CI/CD trên AWS với CodePipeline | [03-aws-codepipeline.md](03-aws-codepipeline.md) | [03-aws-codepipeline.pdf](03-aws-codepipeline.pdf) | Hoàn thành |
 | 04 | GitHub Actions | [04-github-actions.md](04-github-actions.md) | [04-github-actions.pdf](04-github-actions.pdf) | Hoàn thành |
 |  | **Lab & Quiz Bài 03-04** | [03-04-codepipeline-github-actions-lab-quiz.md](03-04-codepipeline-github-actions-lab-quiz.md) | [03-04-codepipeline-github-actions-lab-quiz.pdf](03-04-codepipeline-github-actions-lab-quiz.pdf) | Hoàn thành |
-| 05 | Pipeline nâng cao và DevSecOps | | | Đang cập nhật |
-| 06 | GitOps với Argo CD | | | Đang cập nhật |
-|  | **Lab & Quiz Bài 05-06** | | | Đang cập nhật |
+| 05 | Pipeline nâng cao và DevSecOps | [05-advanced-pipelines-devsecops.md](05-advanced-pipelines-devsecops.md) | [05-advanced-pipelines-devsecops.pdf](05-advanced-pipelines-devsecops.pdf) | Hoàn thành |
+| 06 | GitOps với Argo CD | [06-gitops-argo-cd.md](06-gitops-argo-cd.md) | [06-gitops-argo-cd.pdf](06-gitops-argo-cd.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 05-06** | [05-06-devsecops-gitops-lab-quiz.md](05-06-devsecops-gitops-lab-quiz.md) | [05-06-devsecops-gitops-lab-quiz.pdf](05-06-devsecops-gitops-lab-quiz.pdf) | Hoàn thành |
 
 ## Cần chuẩn bị gì
 
