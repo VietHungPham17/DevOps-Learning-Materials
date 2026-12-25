@@ -122,7 +122,7 @@ class JsonLog(logging.Formatter):
 
 Ngôn ngữ khác có sẵn: `slog` (Go), pino (Node.js), Logback với JSON encoder (Java).
 
-## 3. Đường ống log
+## 3. Pipeline thu thập log
 
 *Slide trang 14 đến 19*
 

@@ -1,6 +1,6 @@
 # Module 6: CI/CD
 
-Biến việc build, test và deploy thành một đường ống tự chạy. Bạn sẽ dựng pipeline trên Jenkins, AWS CodePipeline và GitHub Actions, thêm các lớp kiểm tra bảo mật, rồi deploy theo kiểu GitOps với Argo CD.
+Biến việc build, test và deploy thành một pipeline tự chạy. Bạn sẽ dựng pipeline trên Jenkins, AWS CodePipeline và GitHub Actions, thêm các lớp kiểm tra bảo mật, rồi deploy theo kiểu GitOps với Argo CD.
 
 Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab & Quiz để thực hành và tự kiểm tra. Bản MD đọc ngay trên GitHub và tiện copy lệnh, bản PDF có sơ đồ đầy đủ.
 

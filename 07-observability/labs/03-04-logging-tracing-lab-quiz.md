@@ -470,7 +470,7 @@ Lần đầu Docker phải tải image, mất vài phút tùy mạng.
 docker compose logs shop-api --tail 4
 ```
 
-Mỗi request là một dòng JSON có `request_id`, `status`, `duration_ms`. Vài dòng chữ thường của Flask lúc khởi động cũng nằm trong đó, đường ống phải chịu được cả hai.
+Mỗi request là một dòng JSON có `request_id`, `status`, `duration_ms`. Vài dòng chữ thường của Flask lúc khởi động cũng nằm trong đó, pipeline phải chịu được cả hai.
 
 #### Bước 5. Gây lỗi và tra theo request_id
 

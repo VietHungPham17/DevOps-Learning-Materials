@@ -17,4 +17,6 @@ Mỗi bài có hai bản: bản **MD** đọc nhanh ngay trên GitHub, tiện tr
 | 7 | Observability | [07-observability/](07-observability/) | [07-observability/](07-observability/) | Hoàn thành |
 | 8 | System Architecture | [08-system-architecture/](08-system-architecture/) | [08-system-architecture/](08-system-architecture/) | Hoàn thành |
 
-Tài liệu sẽ tiếp tục được cập nhật dần. Nếu thấy chỗ nào sai hoặc khó hiểu, bạn cứ mở issue nhé.
+Học xong 8 module nền tảng, bạn có thể xem tiếp bộ [AI for DevOps Materials](https://github.com/VietHungPham17/AI-for-DevOps-Materials).
+
+Tài liệu sẽ tiếp tục được cập nhật dần. Nếu thấy chỗ nào sai hoặc khó hiểu, bạn cứ [mở issue](https://github.com/VietHungPham17/DevOps-Learning-Materials/issues) nhé.
