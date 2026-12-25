@@ -9,3 +9,6 @@
 
 # Windows
 Thumbs.db
+
+# Công cụ dựng slide (chỉ dùng ở máy local)
+_slide-builder/
