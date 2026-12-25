@@ -15,6 +15,6 @@ Mỗi bài có hai bản: bản **MD** đọc nhanh ngay trên GitHub, tiện tr
 | 5 | Git | [05-git/](05-git/) | [05-git/](05-git/) | Hoàn thành |
 | 6 | CI/CD | | | Đang cập nhật |
 | 7 | Observability | | | Đang cập nhật |
-| 8 | System Architecture | | | Đang cập nhật |
+| 8 | System Architecture | [08-system-architecture/](08-system-architecture/) | [08-system-architecture/](08-system-architecture/) | Đang cập nhật (2/4) |
 
 Tài liệu sẽ tiếp tục được cập nhật dần. Nếu thấy chỗ nào sai hoặc khó hiểu, bạn cứ mở issue nhé.
