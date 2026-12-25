@@ -11,9 +11,9 @@ Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab
 | 01 | Nền tảng AWS và IAM | [01-aws-foundations-iam.md](01-aws-foundations-iam.md) | [01-aws-foundations-iam.pdf](01-aws-foundations-iam.pdf) | Hoàn thành |
 | 02 | Mạng và máy chủ trên AWS | [02-aws-network-compute.md](02-aws-network-compute.md) | [02-aws-network-compute.pdf](02-aws-network-compute.pdf) | Hoàn thành |
 |  | **Lab & Quiz Bài 01-02** | [01-02-aws-iam-network-compute-lab-quiz.md](01-02-aws-iam-network-compute-lab-quiz.md) | [01-02-aws-iam-network-compute-lab-quiz.pdf](01-02-aws-iam-network-compute-lab-quiz.pdf) | Hoàn thành |
-| 03 | Lưu trữ và Database trên AWS | | | Đang cập nhật |
-| 04 | Container và Serverless trên AWS | | | Đang cập nhật |
-|  | **Lab & Quiz Bài 03-04** | | | Đang cập nhật |
+| 03 | Lưu trữ và Database trên AWS | [03-aws-storage-database.md](03-aws-storage-database.md) | [03-aws-storage-database.pdf](03-aws-storage-database.pdf) | Hoàn thành |
+| 04 | Container và Serverless trên AWS | [04-aws-containers-serverless.md](04-aws-containers-serverless.md) | [04-aws-containers-serverless.pdf](04-aws-containers-serverless.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 03-04** | [03-04-aws-storage-serverless-lab-quiz.md](03-04-aws-storage-serverless-lab-quiz.md) | [03-04-aws-storage-serverless-lab-quiz.pdf](03-04-aws-storage-serverless-lab-quiz.pdf) | Hoàn thành |
 | 05 | Infrastructure as Code và Terraform căn bản | | | Đang cập nhật |
 | 06 | Terraform nâng cao | | | Đang cập nhật |
 | 07 | Quản lý cấu hình với Ansible | | | Đang cập nhật |
