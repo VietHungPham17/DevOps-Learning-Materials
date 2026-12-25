@@ -12,7 +12,7 @@ Mỗi bài có hai bản: bản **MD** đọc nhanh ngay trên GitHub, tiện tr
 | 2 | Linux | [02-linux/](02-linux/) | [02-linux/](02-linux/) | Đang cập nhật (2/11) |
 | 3 | Cloud và Infrastructure as Code | | | Đang cập nhật |
 | 4 | Docker, Kubernetes | | | Đang cập nhật |
-| 5 | Git | | | Đang cập nhật |
+| 5 | Git | [05-git/](05-git/) | [05-git/](05-git/) | Hoàn thành |
 | 6 | CI/CD | | | Đang cập nhật |
 | 7 | Observability | | | Đang cập nhật |
 | 8 | System Architecture | | | Đang cập nhật |
