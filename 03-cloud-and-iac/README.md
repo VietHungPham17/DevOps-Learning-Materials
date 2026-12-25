@@ -14,10 +14,10 @@ Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab
 | 03 | Lưu trữ và Database trên AWS | [03-aws-storage-database.md](03-aws-storage-database.md) | [03-aws-storage-database.pdf](03-aws-storage-database.pdf) | Hoàn thành |
 | 04 | Container và Serverless trên AWS | [04-aws-containers-serverless.md](04-aws-containers-serverless.md) | [04-aws-containers-serverless.pdf](04-aws-containers-serverless.pdf) | Hoàn thành |
 |  | **Lab & Quiz Bài 03-04** | [03-04-aws-storage-serverless-lab-quiz.md](03-04-aws-storage-serverless-lab-quiz.md) | [03-04-aws-storage-serverless-lab-quiz.pdf](03-04-aws-storage-serverless-lab-quiz.pdf) | Hoàn thành |
-| 05 | Infrastructure as Code và Terraform căn bản | | | Đang cập nhật |
-| 06 | Terraform nâng cao | | | Đang cập nhật |
-| 07 | Quản lý cấu hình với Ansible | | | Đang cập nhật |
-|  | **Lab & Quiz Bài 05-07** | | | Đang cập nhật |
+| 05 | Infrastructure as Code và Terraform căn bản | [05-iac-terraform-basics.md](05-iac-terraform-basics.md) | [05-iac-terraform-basics.pdf](05-iac-terraform-basics.pdf) | Hoàn thành |
+| 06 | Terraform nâng cao | [06-terraform-advanced.md](06-terraform-advanced.md) | [06-terraform-advanced.pdf](06-terraform-advanced.pdf) | Hoàn thành |
+| 07 | Quản lý cấu hình với Ansible | [07-ansible-configuration-management.md](07-ansible-configuration-management.md) | [07-ansible-configuration-management.pdf](07-ansible-configuration-management.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 05-07** | [05-07-terraform-ansible-lab-quiz.md](05-07-terraform-ansible-lab-quiz.md) | [05-07-terraform-ansible-lab-quiz.pdf](05-07-terraform-ansible-lab-quiz.pdf) | Hoàn thành |
 
 ## Cần chuẩn bị gì
 
