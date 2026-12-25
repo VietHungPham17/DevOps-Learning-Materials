@@ -1,0 +1,32 @@
+# Module 2: Linux
+
+Gần như server, container và công cụ DevOps nào cũng chạy trên Linux. Module này đi từ chỗ chưa biết gì tới lúc bạn tự dựng được một máy Linux, làm việc thoải mái với dòng lệnh, chạy dịch vụ và biết tìm lỗi khi mạng có vấn đề.
+
+Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab & Quiz để thực hành và tự kiểm tra. Bản MD đọc ngay trên GitHub và tiện copy lệnh, bản PDF có sơ đồ đầy đủ.
+
+## Mục lục
+
+| Bài | Nội dung | Đọc nhanh (MD) | PDF | Trạng thái |
+|:---:|---|---|---|---|
+| 01 | Tổng quan Hệ điều hành Linux | [01-linux-os-overview.md](01-linux-os-overview.md) | [01-linux-os-overview.pdf](01-linux-os-overview.pdf) | Hoàn thành |
+| 02 | Cài đặt Môi trường Thực hành Linux | [02-linux-installation.md](02-linux-installation.md) | [02-linux-installation.pdf](02-linux-installation.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 01-02** | [01-02-linux-os-install-lab-quiz.md](01-02-linux-os-install-lab-quiz.md) | [01-02-linux-os-install-lab-quiz.pdf](01-02-linux-os-install-lab-quiz.pdf) | Hoàn thành |
+| 03 | Dòng lệnh Linux | | | Đang cập nhật |
+| 04 | Quản lý gói phần mềm | | | Đang cập nhật |
+| 05 | Trình soạn thảo văn bản và Bash Scripting | | | Đang cập nhật |
+|  | **Lab & Quiz Bài 03-05** | | | Đang cập nhật |
+| 06 | Dịch vụ hệ thống và dịch vụ mạng | | | Đang cập nhật |
+| 07 | Database, Web Server và Disaster Recovery | | | Đang cập nhật |
+| 08 | Lưu trữ trên Linux | | | Đang cập nhật |
+|  | **Lab & Quiz Bài 06-08** | | | Đang cập nhật |
+| 09 | Nền tảng về mạng | | | Đang cập nhật |
+| 10 | Mạng trên Linux và cách tìm lỗi | | | Đang cập nhật |
+| 11 | Bảo mật Linux và bảo mật mạng | | | Đang cập nhật |
+|  | **Lab & Quiz Bài 09-11** | | | Đang cập nhật |
+
+## Cần chuẩn bị gì
+
+- Laptop có từ 8 GB RAM, ổ đĩa còn trống khoảng 30 GB.
+- Chưa cần biết Linux. Bài 02 sẽ giúp bạn chọn cách dựng máy hợp với Windows, macOS hoặc Linux đang dùng.
+
+Quay lại [mục lục chính](../README.md).
