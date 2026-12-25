@@ -11,7 +11,7 @@ Mỗi bài có hai bản: bản **MD** đọc nhanh ngay trên GitHub, tiện tr
 | 1 | DevOps Fundamentals | [Đọc nhanh (MD)](01-devops-fundamentals/01-devops-fundamentals.md) · [Slide (PDF)](01-devops-fundamentals/01-devops-fundamentals.pdf) | [Đọc nhanh (MD)](01-devops-fundamentals/01-devops-fundamentals-lab-quiz.md) · [PDF](01-devops-fundamentals/01-devops-fundamentals-lab-quiz.pdf) | Hoàn thành |
 | 2 | Linux | [02-linux/](02-linux/) | [02-linux/](02-linux/) | Hoàn thành |
 | 3 | Cloud và Infrastructure as Code | [03-cloud-and-iac/](03-cloud-and-iac/) | [03-cloud-and-iac/](03-cloud-and-iac/) | Hoàn thành |
-| 4 | Docker, Kubernetes | [04-docker-and-kubernetes/](04-docker-and-kubernetes/) | [04-docker-and-kubernetes/](04-docker-and-kubernetes/) | Đang cập nhật (5/9) |
+| 4 | Docker, Kubernetes | [04-docker-and-kubernetes/](04-docker-and-kubernetes/) | [04-docker-and-kubernetes/](04-docker-and-kubernetes/) | Đang cập nhật (7/9) |
 | 5 | Git | [05-git/](05-git/) | [05-git/](05-git/) | Hoàn thành |
 | 6 | CI/CD | [06-cicd/](06-cicd/) | [06-cicd/](06-cicd/) | Hoàn thành |
 | 7 | Observability | [07-observability/](07-observability/) | [07-observability/](07-observability/) | Hoàn thành |
