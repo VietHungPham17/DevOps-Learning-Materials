@@ -19,10 +19,10 @@ Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab
 | 07 | Database, Web Server và Disaster Recovery | [07-databases-webservers-dr.md](07-databases-webservers-dr.md) | [07-databases-webservers-dr.pdf](07-databases-webservers-dr.pdf) | Hoàn thành |
 | 08 | Lưu trữ trên Linux | [08-linux-storage.md](08-linux-storage.md) | [08-linux-storage.pdf](08-linux-storage.pdf) | Hoàn thành |
 |  | **Lab & Quiz Bài 06-08** | [06-08-services-storage-lab-quiz.md](06-08-services-storage-lab-quiz.md) | [06-08-services-storage-lab-quiz.pdf](06-08-services-storage-lab-quiz.pdf) | Hoàn thành |
-| 09 | Nền tảng về mạng | | | Đang cập nhật |
-| 10 | Mạng trên Linux và cách tìm lỗi | | | Đang cập nhật |
-| 11 | Bảo mật Linux và bảo mật mạng | | | Đang cập nhật |
-|  | **Lab & Quiz Bài 09-11** | | | Đang cập nhật |
+| 09 | Nền tảng về mạng | [09-networking-fundamentals.md](09-networking-fundamentals.md) | [09-networking-fundamentals.pdf](09-networking-fundamentals.pdf) | Hoàn thành |
+| 10 | Mạng trên Linux và cách tìm lỗi | [10-linux-networking-troubleshooting.md](10-linux-networking-troubleshooting.md) | [10-linux-networking-troubleshooting.pdf](10-linux-networking-troubleshooting.pdf) | Hoàn thành |
+| 11 | Bảo mật Linux và bảo mật mạng | [11-linux-and-network-security.md](11-linux-and-network-security.md) | [11-linux-and-network-security.pdf](11-linux-and-network-security.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 09-11** | [09-11-networking-security-lab-quiz.md](09-11-networking-security-lab-quiz.md) | [09-11-networking-security-lab-quiz.pdf](09-11-networking-security-lab-quiz.pdf) | Hoàn thành |
 
 ## Cần chuẩn bị gì
 
