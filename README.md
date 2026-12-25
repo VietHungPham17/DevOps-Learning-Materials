@@ -9,7 +9,7 @@ Mỗi bài có hai bản: bản **MD** đọc nhanh ngay trên GitHub, tiện tr
 | Module | Nội dung | Bài giảng | Lab & Quiz | Trạng thái |
 |:---:|---|---|---|---|
 | 1 | DevOps Fundamentals | [Đọc nhanh (MD)](01-devops-fundamentals/01-devops-fundamentals.md) · [Slide (PDF)](01-devops-fundamentals/01-devops-fundamentals.pdf) | [Đọc nhanh (MD)](01-devops-fundamentals/01-devops-fundamentals-lab-quiz.md) · [PDF](01-devops-fundamentals/01-devops-fundamentals-lab-quiz.pdf) | Hoàn thành |
-| 2 | Linux | [02-linux/](02-linux/) | [02-linux/](02-linux/) | Đang cập nhật (8/11) |
+| 2 | Linux | [02-linux/](02-linux/) | [02-linux/](02-linux/) | Hoàn thành |
 | 3 | Cloud và Infrastructure as Code | [03-cloud-and-iac/](03-cloud-and-iac/) | [03-cloud-and-iac/](03-cloud-and-iac/) | Đang cập nhật (2/7) |
 | 4 | Docker, Kubernetes | | | Đang cập nhật |
 | 5 | Git | [05-git/](05-git/) | [05-git/](05-git/) | Hoàn thành |

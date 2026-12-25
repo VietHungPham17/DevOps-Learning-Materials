@@ -11,10 +11,10 @@ Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab
 | 01 | Tổng quan Hệ điều hành Linux | [01-linux-os-overview.md](01-linux-os-overview.md) | [01-linux-os-overview.pdf](01-linux-os-overview.pdf) | Hoàn thành |
 | 02 | Cài đặt Môi trường Thực hành Linux | [02-linux-installation.md](02-linux-installation.md) | [02-linux-installation.pdf](02-linux-installation.pdf) | Hoàn thành |
 |  | **Lab & Quiz Bài 01-02** | [01-02-linux-os-install-lab-quiz.md](01-02-linux-os-install-lab-quiz.md) | [01-02-linux-os-install-lab-quiz.pdf](01-02-linux-os-install-lab-quiz.pdf) | Hoàn thành |
-| 03 | Dòng lệnh Linux | | | Đang cập nhật |
-| 04 | Quản lý gói phần mềm | | | Đang cập nhật |
-| 05 | Trình soạn thảo văn bản và Bash Scripting | | | Đang cập nhật |
-|  | **Lab & Quiz Bài 03-05** | | | Đang cập nhật |
+| 03 | Dòng lệnh Linux | [03-linux-command-line.md](03-linux-command-line.md) | [03-linux-command-line.pdf](03-linux-command-line.pdf) | Hoàn thành |
+| 04 | Quản lý gói phần mềm | [04-package-management.md](04-package-management.md) | [04-package-management.pdf](04-package-management.pdf) | Hoàn thành |
+| 05 | Trình soạn thảo văn bản và Bash Scripting | [05-text-editors-and-bash-scripting.md](05-text-editors-and-bash-scripting.md) | [05-text-editors-and-bash-scripting.pdf](05-text-editors-and-bash-scripting.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 03-05** | [03-05-cli-package-bash-lab-quiz.md](03-05-cli-package-bash-lab-quiz.md) | [03-05-cli-package-bash-lab-quiz.pdf](03-05-cli-package-bash-lab-quiz.pdf) | Hoàn thành |
 | 06 | Dịch vụ hệ thống và dịch vụ mạng | [06-system-services-network.md](06-system-services-network.md) | [06-system-services-network.pdf](06-system-services-network.pdf) | Hoàn thành |
 | 07 | Database, Web Server và Disaster Recovery | [07-databases-webservers-dr.md](07-databases-webservers-dr.md) | [07-databases-webservers-dr.pdf](07-databases-webservers-dr.pdf) | Hoàn thành |
 | 08 | Lưu trữ trên Linux | [08-linux-storage.md](08-linux-storage.md) | [08-linux-storage.pdf](08-linux-storage.pdf) | Hoàn thành |
