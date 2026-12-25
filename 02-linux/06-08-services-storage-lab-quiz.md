@@ -28,7 +28,7 @@ Ba lab đều theo một kiểu: dựng lên, cố tình làm hỏng, rồi tự
 **Chuẩn bị**
 
 - [ ] Đăng nhập được vào `lab01` bằng user có quyền sudo.
-- [ ] Trước khi cài, lệnh `sudo ss -tlnp | grep -E ":(80|8000) "` không in ra gì.
+- [ ] Trước khi cài, lệnh `sudo ss -tlnp | grep -E ":(80|8080) "` không in ra gì.
 - [ ] Đã cài phần mềm, chạy khối lệnh ứng với distro của bạn.
 
 Ubuntu:
@@ -79,7 +79,7 @@ class Shop(BaseHTTPRequestHandler):
         ip = headers.get("X-Forwarded-For", self.client_address[0])
         print(ip, fmt % args, flush=True)
 
-port = int(os.environ.get("PORT", "8000"))
+port = int(os.environ.get("PORT", "8080"))
 server = ThreadingHTTPServer(("127.0.0.1", port), Shop)
 print(f"shop-api nghe tại 127.0.0.1:{port}", flush=True)
 server.serve_forever()
@@ -94,13 +94,13 @@ sudo -u shop python3 /opt/shop-api/app.py
 ```
 
 ```text
-shop-api nghe tại 127.0.0.1:8000
+shop-api nghe tại 127.0.0.1:8080
 ```
 
 Mở thêm một cửa sổ SSH và gọi thử, phải có `200 OK`:
 
 ```bash
-curl -i http://127.0.0.1:8000/health
+curl -i http://127.0.0.1:8080/health
 ```
 
 Xong thì quay lại cửa sổ đầu, nhấn Ctrl+C để tắt.
@@ -119,7 +119,7 @@ After=network.target
 [Service]
 User=shop
 WorkingDirectory=/opt/shop-api
-Environment=PORT=8000
+Environment=PORT=8080
 ExecStart=/usr/bin/python3 /opt/shop-api/app.py
 Restart=on-failure
 RestartSec=3
@@ -135,7 +135,7 @@ systemd-analyze verify /etc/systemd/system/shop-api.service
 sudo systemctl daemon-reload
 sudo systemctl enable --now shop-api
 systemctl status shop-api --no-pager
-curl http://127.0.0.1:8000/products
+curl http://127.0.0.1:8080/products
 sudo journalctl -u shop-api -n 5 --no-pager
 ```
 
@@ -171,7 +171,7 @@ server {
     server_name shop.example.com;
 
     location / {
-        proxy_pass http://127.0.0.1:8000;
+        proxy_pass http://127.0.0.1:8080;
         proxy_set_header Host $host;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Proto $scheme;
@@ -212,13 +212,13 @@ Trước khi chạy, thử đoán xem khách sẽ thấy gì và dòng log nào 
 sudo systemctl stop shop-api
 curl -i http://shop.example.com/health
 sudo tail -n 1 /var/log/nginx/error.log
-sudo ss -tlnp | grep 8000
+sudo ss -tlnp | grep 8080
 ```
 
 <details>
 <summary>Đã thử đoán rồi, xem lời giải</summary>
 
-Bạn thấy `502 Bad Gateway`, log ghi `connect() failed (111: Connection refused)`, và không có ai nghe ở port 8000. nginx không sai gì cả. Bật lại rồi gọi thử, phải ra 200:
+Bạn thấy `502 Bad Gateway`, log ghi `connect() failed (111: Connection refused)`, và không có ai nghe ở port 8080. nginx không sai gì cả. Bật lại rồi gọi thử, phải ra 200:
 
 ```bash
 sudo systemctl start shop-api
@@ -258,7 +258,7 @@ curl http://shop.example.com/health
 - [ ] `systemctl is-enabled shop-api` in ra `enabled`.
 - [ ] `curl http://shop.example.com/health` trả về `{"status": "ok"}`.
 - [ ] Giải thích được 502 và 203/EXEC khác nhau ở đâu, và xem log nào cho mỗi lỗi.
-- [ ] `sudo ss -tlnp` cho thấy port 8000 chỉ nghe ở 127.0.0.1.
+- [ ] `sudo ss -tlnp` cho thấy port 8080 chỉ nghe ở 127.0.0.1.
 
 **Dọn dẹp Lab 1**
 
@@ -651,7 +651,7 @@ Mỗi câu có một đáp án đúng, năm câu cho mỗi bài. Làm hết rồ
 - **A.** RestartSec đặt quá ngắn
 - **B.** Unit thiếu dòng User=
 - **C.** Đã start nhưng chưa enable
-- **D.** Port 8000 đã bị chiếm mất
+- **D.** Port 8080 đã bị chiếm mất
 
 <details>
 <summary>Xem đáp án và giải thích</summary>
@@ -667,7 +667,7 @@ Dịch vụ không lên, `systemctl status` ghi `status=203/EXEC`. Nên xem gì 
 - **A.** Đường dẫn trong ExecStart=
 - **B.** Log lỗi trong code Python
 - **C.** Mật khẩu của database
-- **D.** Tường lửa của port 8000
+- **D.** Tường lửa của port 8080
 
 <details>
 <summary>Xem đáp án và giải thích</summary>

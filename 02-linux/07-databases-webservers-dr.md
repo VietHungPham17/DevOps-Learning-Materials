@@ -9,7 +9,7 @@ Dữ liệu nằm ở đâu, request đi vào bằng cửa nào, và làm gì kh
 ```mermaid
 flowchart LR
   K[Khách hàng] -->|80, 443| N[nginx]
-  N -->|8000, trong máy| A[shop-api]
+  N -->|8080, trong máy| A[shop-api]
   A -->|5432, trong máy| D[(PostgreSQL)]
   D -->|mỗi đêm| B[Backup ở nơi khác]
 ```
@@ -191,7 +191,7 @@ server {
     server_name shop.example.com;
 
     location / {
-        proxy_pass http://127.0.0.1:8000;
+        proxy_pass http://127.0.0.1:8080;
         proxy_set_header Host $host;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Proto $scheme;
@@ -238,7 +238,7 @@ Tách web, app và database thì thêm được máy đúng chỗ cần, và k�
 Đi từ trong ra ngoài, tới đoạn nào hỏng thì dừng lại ở đó:
 
 ```bash
-curl -i http://127.0.0.1:8000/health
+curl -i http://127.0.0.1:8080/health
 curl -i -H "Host: shop.example.com" http://127.0.0.1/health
 sudo tail -n 20 /var/log/nginx/error.log
 ```

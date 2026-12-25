@@ -43,7 +43,7 @@ After=network.target
 [Service]
 User=shop
 WorkingDirectory=/opt/shop-api
-Environment=PORT=8000
+Environment=PORT=8080
 ExecStart=/usr/bin/python3 /opt/shop-api/app.py
 Restart=on-failure
 RestartSec=3
