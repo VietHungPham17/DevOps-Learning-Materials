@@ -627,6 +627,7 @@ pipeline {
         DEPLOY_TOKEN = credentials('deploy-token')
       }
       steps {
+        // chọn file, ghi current.txt, chờ /health
         script {
           env.FILE = params.ROLLBACK_TO ?: "shop-api-${env.VERSION}.tar.gz"
         }
