@@ -8,12 +8,12 @@ Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab
 
 | Bài | Nội dung | Đọc nhanh (MD) | PDF | Trạng thái |
 |:---:|---|---|---|---|
-| 01 | Monitoring, SLO và cảnh báo | [01-monitoring-and-alerting.md](01-monitoring-and-alerting.md) | [01-monitoring-and-alerting.pdf](01-monitoring-and-alerting.pdf) | Hoàn thành |
-| 02 | Prometheus và Grafana | [02-prometheus-grafana.md](02-prometheus-grafana.md) | [02-prometheus-grafana.pdf](02-prometheus-grafana.pdf) | Hoàn thành |
-|  | **Lab & Quiz Bài 01-02** | [01-02-monitoring-lab-quiz.md](01-02-monitoring-lab-quiz.md) | [01-02-monitoring-lab-quiz.pdf](01-02-monitoring-lab-quiz.pdf) | Hoàn thành |
-| 03 | Quản lý log tập trung | [03-centralized-logging.md](03-centralized-logging.md) | [03-centralized-logging.pdf](03-centralized-logging.pdf) | Hoàn thành |
-| 04 | Distributed Tracing với OpenTelemetry | [04-distributed-tracing.md](04-distributed-tracing.md) | [04-distributed-tracing.pdf](04-distributed-tracing.pdf) | Hoàn thành |
-|  | **Lab & Quiz Bài 03-04** | [03-04-logging-tracing-lab-quiz.md](03-04-logging-tracing-lab-quiz.md) | [03-04-logging-tracing-lab-quiz.pdf](03-04-logging-tracing-lab-quiz.pdf) | Hoàn thành |
+| 01 | Monitoring, SLO và cảnh báo | [01-monitoring-and-alerting.md](notes/01-monitoring-and-alerting.md) | [01-monitoring-and-alerting.pdf](slides/01-monitoring-and-alerting.pdf) | Hoàn thành |
+| 02 | Prometheus và Grafana | [02-prometheus-grafana.md](notes/02-prometheus-grafana.md) | [02-prometheus-grafana.pdf](slides/02-prometheus-grafana.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 01-02** | [01-02-monitoring-lab-quiz.md](labs/01-02-monitoring-lab-quiz.md) | [01-02-monitoring-lab-quiz.pdf](labs/01-02-monitoring-lab-quiz.pdf) | Hoàn thành |
+| 03 | Quản lý log tập trung | [03-centralized-logging.md](notes/03-centralized-logging.md) | [03-centralized-logging.pdf](slides/03-centralized-logging.pdf) | Hoàn thành |
+| 04 | Distributed Tracing với OpenTelemetry | [04-distributed-tracing.md](notes/04-distributed-tracing.md) | [04-distributed-tracing.pdf](slides/04-distributed-tracing.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 03-04** | [03-04-logging-tracing-lab-quiz.md](labs/03-04-logging-tracing-lab-quiz.md) | [03-04-logging-tracing-lab-quiz.pdf](labs/03-04-logging-tracing-lab-quiz.pdf) | Hoàn thành |
 
 ## Cần chuẩn bị gì
 

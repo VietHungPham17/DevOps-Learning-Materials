@@ -8,10 +8,10 @@ Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab
 
 | Bài | Nội dung | Đọc nhanh (MD) | PDF | Trạng thái |
 |:---:|---|---|---|---|
-| 01 | Git căn bản | [01-git-fundamentals.md](01-git-fundamentals.md) | [01-git-fundamentals.pdf](01-git-fundamentals.pdf) | Hoàn thành |
-| 02 | Nhánh, gộp và sửa sai trong Git | [02-git-branching-and-undo.md](02-git-branching-and-undo.md) | [02-git-branching-and-undo.pdf](02-git-branching-and-undo.pdf) | Hoàn thành |
-| 03 | Làm việc nhóm với Git | [03-git-team-workflows.md](03-git-team-workflows.md) | [03-git-team-workflows.pdf](03-git-team-workflows.pdf) | Hoàn thành |
-|  | **Lab & Quiz Bài 01-03** | [01-03-git-lab-quiz.md](01-03-git-lab-quiz.md) | [01-03-git-lab-quiz.pdf](01-03-git-lab-quiz.pdf) | Hoàn thành |
+| 01 | Git căn bản | [01-git-fundamentals.md](notes/01-git-fundamentals.md) | [01-git-fundamentals.pdf](slides/01-git-fundamentals.pdf) | Hoàn thành |
+| 02 | Nhánh, gộp và sửa sai trong Git | [02-git-branching-and-undo.md](notes/02-git-branching-and-undo.md) | [02-git-branching-and-undo.pdf](slides/02-git-branching-and-undo.pdf) | Hoàn thành |
+| 03 | Làm việc nhóm với Git | [03-git-team-workflows.md](notes/03-git-team-workflows.md) | [03-git-team-workflows.pdf](slides/03-git-team-workflows.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 01-03** | [01-03-git-lab-quiz.md](labs/01-03-git-lab-quiz.md) | [01-03-git-lab-quiz.pdf](labs/01-03-git-lab-quiz.pdf) | Hoàn thành |
 
 ## Cần chuẩn bị gì
 
