@@ -18,9 +18,9 @@ Bạn nên học lần lượt từ Bài 01. Sau mỗi nhóm bài có phần Lab
 | 06 | Cấu hình, lưu trữ và ứng dụng có trạng thái | [06-kubernetes-config-storage.md](06-kubernetes-config-storage.md) | [06-kubernetes-config-storage.pdf](06-kubernetes-config-storage.pdf) | Hoàn thành |
 | 07 | Helm và AWS Load Balancer Controller | [07-helm-and-aws-load-balancer.md](07-helm-and-aws-load-balancer.md) | [07-helm-and-aws-load-balancer.pdf](07-helm-and-aws-load-balancer.pdf) | Hoàn thành |
 |  | **Lab & Quiz Bài 06-07** | [06-07-storage-helm-lab-quiz.md](06-07-storage-helm-lab-quiz.md) | [06-07-storage-helm-lab-quiz.pdf](06-07-storage-helm-lab-quiz.pdf) | Hoàn thành |
-| 08 | Vận hành cluster và Kubespray | | | Đang cập nhật |
-| 09 | Hệ sinh thái Cloud Native | | | Đang cập nhật |
-|  | **Lab & Quiz Bài 08-09** | | | Đang cập nhật |
+| 08 | Vận hành cluster và Kubespray | [08-kubernetes-cluster-operations.md](08-kubernetes-cluster-operations.md) | [08-kubernetes-cluster-operations.pdf](08-kubernetes-cluster-operations.pdf) | Hoàn thành |
+| 09 | Hệ sinh thái Cloud Native | [09-cloud-native-ecosystem.md](09-cloud-native-ecosystem.md) | [09-cloud-native-ecosystem.pdf](09-cloud-native-ecosystem.pdf) | Hoàn thành |
+|  | **Lab & Quiz Bài 08-09** | [08-09-operations-cloud-native-lab-quiz.md](08-09-operations-cloud-native-lab-quiz.md) | [08-09-operations-cloud-native-lab-quiz.pdf](08-09-operations-cloud-native-lab-quiz.pdf) | Hoàn thành |
 
 ## Cần chuẩn bị gì
 
