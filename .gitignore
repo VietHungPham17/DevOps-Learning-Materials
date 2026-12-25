@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+._*
+
+# File tạm của Microsoft Office
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Windows
+Thumbs.db
